@@ -1,0 +1,63 @@
+{
+  "$description": "Portfólio v0.1 — paleta amostrada de image#2 (retrato), direção visual de image#1.",
+  "color": {
+    "ink": { "$value": "#171618", "$type": "color", "$description": "Paletó/cabelo — fundo principal" },
+    "ink-deep": { "$value": "#131010", "$type": "color", "$description": "Sombra profunda" },
+    "ink-soft": { "$value": "#1B1A1C", "$type": "color", "$description": "Painéis" },
+    "cream": { "$value": "#D7D4CF", "$type": "color", "$description": "Camisa — texto principal" },
+    "sand": { "$value": "#C5A88A", "$type": "color", "$description": "Parede quente — regras e arcos" },
+    "clay": { "$value": "#D48D70", "$type": "color", "$description": "Pele — acento primário" },
+    "clay-dark": { "$value": "#A98662", "$type": "color", "$description": "Pele em sombra — hover" },
+    "skin-shadow": { "$value": "#8F644A", "$type": "color", "$description": "Sombra da pele" },
+    "olive": { "$value": "#595B49", "$type": "color", "$description": "Planta — superfície secundária" },
+    "stone": { "$value": "#848477", "$type": "color", "$description": "Janela — bordas" },
+    "mist": { "$value": "#BDB9AE", "$type": "color", "$description": "Texto secundário" },
+    "umber": { "$value": "#373024", "$type": "color", "$description": "Detalhe quente escuro" },
+    "raised": { "$value": "#22211F", "$type": "color", "$description": "Derivado de ink — cards" },
+    "line": { "$value": "rgba(197,168,138,0.28)", "$type": "color", "$description": "Sand a 28% — fileiras" }
+  },
+  "semantic": {
+    "bg-canvas": { "$value": "{color.ink}", "$type": "color" },
+    "bg-deep": { "$value": "{color.ink-deep}", "$type": "color" },
+    "bg-raised": { "$value": "{color.raised}", "$type": "color" },
+    "bg-surface": { "$value": "{color.olive}", "$type": "color" },
+    "text-primary": { "$value": "{color.cream}", "$type": "color" },
+    "text-secondary": { "$value": "{color.mist}", "$type": "color" },
+    "text-on-accent": { "$value": "{color.ink}", "$type": "color" },
+    "border-subtle": { "$value": "{color.line}", "$type": "color" },
+    "border-strong": { "$value": "{color.stone}", "$type": "color" },
+    "accent": { "$value": "{color.clay}", "$type": "color" },
+    "accent-hover": { "$value": "{color.clay-dark}", "$type": "color" },
+    "accent-quiet": { "$value": "{color.sand}", "$type": "color" }
+  },
+  "font": {
+    "display": { "$value": "Anton", "$type": "fontFamily", "$description": "Blocos condensados em caixa alta" },
+    "body": { "$value": "Archivo", "$type": "fontFamily" }
+  },
+  "size": {
+    "display": { "$value": "clamp(56px, 14vw, 150px)", "$type": "dimension" },
+    "h1": { "$value": "clamp(40px, 7vw, 76px)", "$type": "dimension" },
+    "h3": { "$value": "24px", "$type": "dimension" },
+    "body": { "$value": "15px", "$type": "dimension" },
+    "label": { "$value": "11px", "$type": "dimension" },
+    "tracking-label": { "$value": "0.18em", "$type": "dimension" }
+  },
+  "space": {
+    "1": { "$value": "4px", "$type": "dimension" },
+    "2": { "$value": "8px", "$type": "dimension" },
+    "3": { "$value": "12px", "$type": "dimension" },
+    "4": { "$value": "16px", "$type": "dimension" },
+    "6": { "$value": "24px", "$type": "dimension" },
+    "8": { "$value": "32px", "$type": "dimension" },
+    "12": { "$value": "48px", "$type": "dimension" },
+    "16": { "$value": "64px", "$type": "dimension" },
+    "24": { "$value": "96px", "$type": "dimension" }
+  },
+  "shape": {
+    "radius": { "$value": "0", "$type": "dimension" },
+    "hairline": { "$value": "1px", "$type": "dimension" },
+    "container-max": { "$value": "1180px", "$type": "dimension" },
+    "grid-columns": { "$value": 12, "$type": "number" },
+    "grid-gutter": { "$value": "24px", "$type": "dimension" }
+  }
+}

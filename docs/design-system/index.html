@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Design System — Portfólio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    /* Paleta extraída do retrato (image#2) */
+    --ink:#171618;            --ink-deep:#131010;       --ink-soft:#1B1A1C;
+    --olive:#595B49;          --stone:#848477;          --mist:#BDB9AE;
+    --cream:#D7D4CF;          --sand:#C5A88A;           --clay:#D48D70;
+    --clay-dark:#A98662;      --skin-shadow:#8F644A;    --umber:#373024;
+    /* Derivados */
+    --raised:#22211F;         --line:rgba(197,168,138,.28);
+    --display:'Anton',Impact,'Arial Narrow',sans-serif;
+    --body:'Archivo',Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{background:var(--ink)}
+  body{margin:0;background:var(--ink);color:var(--cream);font-family:var(--body);font-size:15px;line-height:1.5}
+  img{max-width:100%;display:block}
+  .wrap{max-width:1180px;margin:0 auto;padding:clamp(20px,4vw,48px)}
+  .rule{height:1px;background:var(--line);border:0;margin:0}
+  .eyebrow{font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--sand);margin:0 0 12px}
+  h2.sec{font-family:var(--display);font-size:clamp(26px,5vw,44px);line-height:1;font-weight:400;letter-spacing:.01em;text-transform:uppercase;margin:0 0 6px;color:var(--cream)}
+  .sec-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 20px;padding-bottom:14px;border-bottom:1px solid var(--line);margin-bottom:26px}
+  .sec-head .note{font-size:12px;color:var(--mist);max-width:52ch;margin:0}
+  section{padding:clamp(36px,6vw,64px) 0 0}
+  .muted{color:var(--mist)}
+
+  /* Header */
+  header{padding:clamp(28px,5vw,56px) 0 0}
+  .top-line{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--sand);padding-bottom:14px;border-bottom:1px solid var(--line)}
+  .hero-title{font-family:var(--display);font-size:clamp(56px,14vw,150px);line-height:.84;text-transform:uppercase;margin:34px 0 18px;color:var(--cream)}
+  .hero-title span{color:var(--clay)}
+  .lede{max-width:62ch;font-size:clamp(15px,2vw,18px);color:var(--mist);margin:0}
+  .lede strong{color:var(--cream);font-weight:600}
+
+  /* References */
+  .refs{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+  .ref{border:1px solid var(--line);padding:12px;min-width:0;background:var(--ink-deep)}
+  .ref img{width:100%;height:210px;object-fit:cover;filter:saturate(.9)}
+  .ref .cap{display:flex;gap:10px;align-items:baseline;margin-top:12px;font-size:12px;color:var(--mist)}
+  .ref .cap b{color:var(--sand);font-size:11px;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap}
+
+  /* Palette */
+  .swatches{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+  .sw{border:1px solid var(--line);min-width:0;overflow:hidden}
+  .sw .chip{height:84px;padding:10px;display:flex;align-items:flex-end;font-family:var(--display);font-size:20px;letter-spacing:.02em}
+  .sw .meta{padding:10px 11px;background:var(--ink-deep)}
+  .sw .meta b{display:block;font-size:12px;color:var(--cream);font-weight:600}
+  .sw .meta span{display:block;font-size:11px;color:var(--mist);margin-top:2px}
+  .on-dark{background:var(--ink);color:var(--cream)}
+  .on-light{background:var(--cream);color:var(--ink)}
+  .group-label{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--sand);margin:26px 0 12px}
+  .group-label:first-of-type{margin-top:0}
+  .contrast{font-variant-numeric:tabular-nums}
+
+  /* Type */
+  .specimen{border:1px solid var(--line);padding:clamp(16px,3vw,28px);background:var(--ink-deep);position:relative;overflow:hidden}
+  .specimen .big{font-family:var(--display);font-size:clamp(48px,10vw,110px);line-height:.85;text-transform:uppercase;color:var(--cream);position:relative;z-index:1}
+  .specimen .big em{font-style:normal;color:var(--clay)}
+  .arc{position:absolute;width:340px;height:340px;border:1px solid var(--sand);border-radius:50%;right:-90px;top:-110px;opacity:.75}
+  .arc.two{width:230px;height:230px;right:-35px;top:-55px;opacity:.45}
+  .table-wrap{overflow-x:auto;margin-top:18px}
+  table{border-collapse:collapse;width:100%;min-width:520px;font-size:13px}
+  th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line)}
+  th{color:var(--sand);font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:700}
+  td:first-child{color:var(--cream);font-weight:600}
+  .sample{font-family:var(--display);text-transform:uppercase;font-size:22px;color:var(--cream)}
+
+  /* Devices */
+  .devices{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+  .device{border:1px solid var(--line);min-height:150px;padding:16px;position:relative;overflow:hidden;background:var(--ink-deep)}
+  .device .lab{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mist);position:relative;z-index:2}
+  .hatch{position:absolute;inset:auto 16px 16px 16px;height:54px;background:repeating-linear-gradient(135deg,transparent 0 9px,var(--sand) 9px 10px);opacity:.85}
+  .arc-mini{position:absolute;width:180px;height:180px;border:1px solid var(--sand);border-radius:50%;right:-50px;bottom:-90px}
+  .arc-mini.inner{width:120px;height:120px;right:-20px;bottom:-60px;opacity:.5}
+  .vertical{position:absolute;right:14px;top:14px;bottom:14px;writing-mode:vertical-rl;transform:rotate(180deg);font-family:var(--display);font-size:26px;letter-spacing:.06em;text-transform:uppercase;color:var(--clay)}
+  .hairlines{position:absolute;left:16px;right:16px;bottom:22px;display:grid;gap:8px}
+  .hairlines i{display:block;height:1px;background:var(--sand)}
+  .hairlines i:nth-child(2){width:72%}
+  .hairlines i:nth-child(3){width:44%}
+  .qr{position:absolute;right:16px;bottom:16px;width:54px;height:54px;border:1px solid var(--sand);display:grid;grid-template-columns:repeat(3,1fr);gap:2px;padding:3px}
+  .qr i{background:var(--sand)}
+  .qr i:nth-child(2),.qr i:nth-child(4),.qr i:nth-child(9){background:transparent}
+
+  /* Spacing */
+  .scale{display:flex;flex-wrap:wrap;gap:8px}
+  .scale div{border:1px solid var(--line);background:var(--ink-deep);padding:8px 12px;font-size:12px;color:var(--mist)}
+  .scale b{color:var(--cream);font-variant-numeric:tabular-nums}
+
+  /* Components */
+  .components{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+  .panel{border:1px solid var(--line);padding:20px;min-width:0;background:var(--ink-deep)}
+  .panel h3{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--sand);margin:0 0 18px}
+  .btn{font-family:var(--body);font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:12px 18px;border:1px solid var(--clay);cursor:pointer}
+  .btn.primary{background:var(--clay);color:var(--ink)}
+  .btn.primary:hover{background:var(--clay-dark);border-color:var(--clay-dark)}
+  .btn.ghost{background:transparent;color:var(--sand);border-color:var(--line)}
+  .btn.ghost:hover{border-color:var(--sand);color:var(--cream)}
+  .row{display:flex;gap:10px;flex-wrap:wrap}
+  .tabs{display:flex;gap:18px;border-bottom:1px solid var(--line);padding-bottom:0;flex-wrap:wrap}
+  .tab{background:none;border:0;border-bottom:3px solid transparent;padding:0 0 10px;font-family:var(--body);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mist);cursor:pointer}
+  .tab.active{color:var(--clay);border-bottom-color:var(--clay);font-weight:700}
+  .tag{display:inline-block;border:1px solid var(--stone);color:var(--mist);font-size:10px;letter-spacing:.12em;text-transform:uppercase;padding:5px 8px}
+  .tag.solid{background:var(--olive);border-color:var(--olive);color:var(--cream)}
+  .card{border:1px solid var(--line);background:var(--raised)}
+  .card .cover{height:100px;background:repeating-linear-gradient(135deg,transparent 0 9px,var(--olive) 9px 10px),var(--ink-deep)}
+  .card .body{padding:14px}
+  .card .body .tag{margin-bottom:8px}
+  .card h4{font-family:var(--display);font-size:24px;font-weight:400;text-transform:uppercase;margin:0 0 6px;color:var(--cream)}
+  .card p{font-size:12px;color:var(--mist);margin:0 0 12px}
+  .artifacts{border-top:1px dashed var(--line);padding-top:10px;display:flex;gap:6px;flex-wrap:wrap}
+  .field{margin-bottom:14px}
+  .field label{display:block;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--sand);margin-bottom:6px}
+  .field input,.field textarea{width:100%;background:transparent;border:0;border-bottom:1px solid var(--stone);color:var(--cream);font-family:var(--body);font-size:13px;padding:8px 0;border-radius:0}
+  .field input::placeholder,.field textarea::placeholder{color:var(--stone)}
+  .field textarea{resize:vertical;min-height:52px}
+  .field input:focus,.field textarea:focus{outline:2px solid var(--clay);outline-offset:4px}
+
+  /* Applied preview */
+  .preview{border:1px solid var(--line);position:relative;overflow:hidden;min-height:420px;background:var(--ink);display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr)}
+  .preview .left{padding:clamp(20px,4vw,40px);position:relative;z-index:2;display:flex;flex-direction:column;justify-content:center;gap:22px}
+  .preview .kicker{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--sand)}
+  .preview .head{font-family:var(--display);font-size:clamp(52px,9vw,104px);line-height:.84;text-transform:uppercase;margin:0;color:var(--cream)}
+  .preview .head em{font-style:normal;color:var(--clay)}
+  .preview p{max-width:38ch;color:var(--mist);font-size:14px;margin:0}
+  .preview .side{position:relative;min-height:280px;background:var(--olive)}
+  .preview .side img{width:100%;height:100%;object-fit:cover;object-position:50% 35%;filter:grayscale(.15) contrast(1.05)}
+  .preview .side:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--ink) 0%,transparent 32%)}
+  .preview .vlabel{position:absolute;right:12px;top:16px;writing-mode:vertical-rl;transform:rotate(180deg);font-family:var(--display);font-size:20px;letter-spacing:.08em;text-transform:uppercase;color:var(--sand);z-index:3}
+  .preview .arc-big{position:absolute;width:320px;height:320px;border:1px solid var(--sand);border-radius:50%;right:-140px;top:-90px;z-index:3;opacity:.8}
+
+  footer{padding:clamp(40px,6vw,72px) 0 60px;color:var(--mist);font-size:12px}
+  footer .rule{margin-bottom:20px}
+  a{color:var(--clay)}
+  code{font-family:ui-monospace,SFMono-Regular,monospace;font-size:12px;color:var(--sand)}
+  @media(max-width:640px){.preview{grid-template-columns:1fr}.preview .side{min-height:240px;order:-1}.preview .side:after{background:linear-gradient(0deg,var(--ink) 0%,transparent 45%)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="top-line"><span>Portfólio · base visual v0.1</span><span>Editorial escuro / retrato como fonte</span></div>
+    <h1 class="hero-title">Design<br><span>system.</span></h1>
+    <p class="lede">Direção de <strong>image#1</strong> — blocos escuros, tipografia condensada em caixa alta, arcos, hachuras e recortes editoriais. Paleta de <strong>image#2</strong> — o retrato: preto do paletó, creme da parede, terracota da pele, verde da planta e cinza da janela.</p>
+  </header>
+
+  <section>
+    <div class="sec-head"><h2 class="sec">Referências</h2><p class="note">O que foi lido de cada imagem. A cor dourada da referência foi trocada pelo areia quente do retrato.</p></div>
+    <div class="refs">
+      <figure class="ref" style="margin:0">
+        <img src="references/direction.png" alt="Colagem de portfólio com fundo verde escuro, tipografia condensada e detalhes dourados">
+        <figcaption class="cap"><b>image#1</b><span>direção visual — composição, escala tipográfica, arcos e hachuras</span></figcaption>
+      </figure>
+      <figure class="ref" style="margin:0">
+        <img src="references/palette.jpg" alt="Retrato usado como fonte da paleta de cores">
+        <figcaption class="cap"><b>image#2</b><span>paleta — amostras lidas do paletó, parede, pele, planta e janela</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2 class="sec">Paleta</h2><p class="note">Valores amostrados da foto. Contraste calculado sobre <code>--ink</code> (#171618).</p></div>
+
+    <p class="group-label">Fundamentos — extraídos do retrato</p>
+    <div class="swatches">
+      <div class="sw"><div class="chip on-dark">#171618</div><div class="meta"><b>Ink / paletó</b><span>base · fundo principal</span><span class="contrast">12,20:1 com creme</span></div></div>
+      <div class="sw"><div class="chip on-dark">#131010</div><div class="meta"><b>Ink deep</b><span>sombra do cabelo</span><span class="contrast">fundo profundo</span></div></div>
+      <div class="sw"><div class="chip on-light">#D7D4CF</div><div class="meta"><b>Cream / camisa</b><span>texto principal</span><span class="contrast">12,20:1 sobre ink</span></div></div>
+      <div class="sw"><div class="chip on-light">#C5A88A</div><div class="meta"><b>Sand / parede</b><span>regras, arcos, detalhes</span><span class="contrast">8,02:1 sobre ink</span></div></div>
+      <div class="sw"><div class="chip on-light">#D48D70</div><div class="meta"><b>Clay / pele</b><span>acento primário, CTA</span><span class="contrast">6,74:1 sobre ink</span></div></div>
+      <div class="sw"><div class="chip on-dark">#A98662</div><div class="meta"><b>Terra / pele sombra</b><span>hover do acento</span><span class="contrast">5,39:1 sobre ink</span></div></div>
+      <div class="sw"><div class="chip on-dark">#595B49</div><div class="meta"><b>Olive / planta</b><span>superfície secundária</span><span class="contrast">4,71:1 com creme</span></div></div>
+      <div class="sw"><div class="chip on-dark">#848477</div><div class="meta"><b>Stone / janela</b><span>bordas e texto secundário</span><span class="contrast">4,76:1 sobre ink</span></div></div>
+      <div class="sw"><div class="chip on-dark">#BDB9AE</div><div class="meta"><b>Mist</b><span>texto secundário</span><span class="contrast">9,20:1 sobre ink</span></div></div>
+      <div class="sw"><div class="chip on-dark">#373024</div><div class="meta"><b>Umber</b><span>detalhe quente escuro</span><span class="contrast">uso decorativo</span></div></div>
+    </div>
+
+    <p class="group-label">Superfícies derivadas</p>
+    <div class="swatches">
+      <div class="sw"><div class="chip on-dark">#22211F</div><div class="meta"><b>Raised</b><span>derivado de #171618 · cards</span></div></div>
+      <div class="sw"><div class="chip on-dark">#1B1A1C</div><div class="meta"><b>Ink soft</b><span>amostrado · painéis</span></div></div>
+      <div class="sw"><div class="chip on-dark">rgba(197,168,138,.28)</div><div class="meta"><b>Line</b><span>sand a 28% · fileiras</span></div></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2 class="sec">Tipografia</h2><p class="note">Anton para os blocos condensados de image#1; Archivo para leitura e interface.</p></div>
+    <div class="specimen">
+      <div class="arc"></div><div class="arc two"></div>
+      <div class="big">Port<br><em>folio.</em></div>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Token</th><th>Fonte</th><th>Tamanho</th><th>Uso</th></tr></thead>
+        <tbody>
+          <tr><td>display</td><td>Anton</td><td>clamp(56px, 14vw, 150px)</td><td>títulos em caixa alta, quebrados em linhas</td></tr>
+          <tr><td>h1</td><td>Anton</td><td>clamp(40px, 7vw, 76px)</td><td>cabeçalhos de seção</td></tr>
+          <tr><td>h3</td><td>Anton</td><td>24px</td><td>títulos de projeto</td></tr>
+          <tr><td>body</td><td>Archivo 400</td><td>15px / 1,5</td><td>parágrafos</td></tr>
+          <tr><td>label</td><td>Archivo 700</td><td>10–11px / 0,18em</td><td>etiquetas em caixa alta</td></tr>
+          <tr><td>vertical</td><td>Anton</td><td>20–26px</td><td>rótulos girados nas bordas</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2 class="sec">Recursos gráficos</h2><p class="note">Os quatro motivos que dão a assinatura visual da referência.</p></div>
+    <div class="devices">
+      <div class="device"><span class="lab">Arcos concêntricos</span><div class="arc-mini"></div><div class="arc-mini inner"></div></div>
+      <div class="device"><span class="lab">Hachura diagonal</span><div class="hatch"></div></div>
+      <div class="device"><span class="lab">Rótulo vertical</span><div class="vertical">Latest works</div></div>
+      <div class="device"><span class="lab">Fileiras + bloco quadriculado</span><div class="hairlines"><i></i><i></i><i></i></div><div class="qr"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2 class="sec">Grade e espaçamento</h2><p class="note">Base 8 px; bordas vivas, sem cantos arredondados.</p></div>
+    <div class="scale">
+      <div><b>4</b> px</div><div><b>8</b> px</div><div><b>12</b> px</div><div><b>16</b> px</div>
+      <div><b>24</b> px</div><div><b>32</b> px</div><div><b>48</b> px</div><div><b>64</b> px</div><div><b>96</b> px</div>
+    </div>
+    <p class="muted" style="font-size:13px;margin-top:16px">Container máximo 1180 px · 12 colunas · gutter 24 px · raio 0 nos painéis, 0 nos botões.</p>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2 class="sec">Componentes base</h2><p class="note">Estados essenciais já definidos para levar ao Figma.</p></div>
+    <div class="components">
+      <div class="panel">
+        <h3>Botões</h3>
+        <div class="row"><button class="btn primary" type="button">Ver projetos</button><button class="btn ghost" type="button">Contato</button></div>
+        <h3 style="margin-top:26px">Navegação</h3>
+        <div class="tabs"><button class="tab" type="button">Sobre</button><button class="tab active" type="button">Projetos</button><button class="tab" type="button">Contato</button></div>
+        <h3 style="margin-top:26px">Etiquetas</h3>
+        <div class="row"><span class="tag">Web</span><span class="tag">Mobile</span><span class="tag solid">Identidade</span></div>
+      </div>
+      <div class="panel">
+        <h3>Card de projeto</h3>
+        <article class="card">
+          <div class="cover"></div>
+          <div class="body">
+            <span class="tag">Produto digital</span>
+            <h4>[Projeto 1]</h4>
+            <p>Descrição curta do projeto e do problema resolvido.</p>
+            <div class="artifacts"><span class="tag">Protótipo</span><span class="tag">Prints</span></div>
+          </div>
+        </article>
+      </div>
+      <div class="panel">
+        <h3>Campo de formulário</h3>
+        <form onsubmit="return false">
+          <div class="field"><label for="ds-nome">Nome</label><input id="ds-nome" type="text" placeholder="Seu nome"></div>
+          <div class="field"><label for="ds-email">E-mail</label><input id="ds-email" type="email" placeholder="voce@empresa.com"></div>
+          <div class="field"><label for="ds-msg">Mensagem</label><textarea id="ds-msg" placeholder="Conte um pouco sobre o projeto..."></textarea></div>
+          <button class="btn primary" type="submit">Enviar mensagem</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2 class="sec">Aplicação</h2><p class="note">Como a direção e a paleta se comportam juntas no topo do portfólio.</p></div>
+    <div class="preview">
+      <div class="left">
+        <span class="kicker">Portfólio · 2026</span>
+        <h3 class="head">Port<br><em>folio.</em></h3>
+        <p>Interfaces claras, com estrutura e intenção. [Nome] — [principal tecnologia].</p>
+        <div class="row"><button class="btn primary" type="button">Ver projetos</button><button class="btn ghost" type="button">Contato</button></div>
+      </div>
+      <div class="side">
+        <img src="references/palette.jpg" alt="Retrato aplicado ao bloco editorial">
+        <span class="vlabel">Latest works</span>
+        <div class="arc-big"></div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <hr class="rule">
+    <p>Arquivos de entrega: <code>design-tokens.css</code> (variáveis CSS) e <code>design-tokens.json</code> (tokens para Figma). Próximo passo: aplicar estes tokens aos 6 frames do wireframe.</p>
+  </footer>
+
+</div>
+</body>
+</html>

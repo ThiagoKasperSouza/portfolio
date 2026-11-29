@@ -29,5 +29,6 @@ npm run test:watch
 - `src/data/projects.ts` — dados e filtros dos projetos.
 - `src/App.test.tsx` — testes de navegação, cards/filtros e formulário.
 - `eslint.config.js` — configuração plana do ESLint com TypeScript, react-hooks e react-refresh.
+- `docs/` — artefatos de design (design system, tokens, canvas do wireframe e SVGs para Figma).
 
 Os conteúdos entre colchetes (`[Seu nome]`, `[Nome do projeto 1]`, etc.) são placeholders do wireframe, mantidos para substituição.

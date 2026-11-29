@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="900" viewBox="0 0 1280 900">
+  <defs>
+    <pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(135)">
+      <rect width="10" height="10" fill="#131010"/>
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#C5A88A" stroke-opacity="0.42" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <g id="background">
+    <rect width="1280" height="900" fill="#171618"/>
+    <circle cx="1220" cy="50" r="210" fill="none" stroke="#C5A88A" stroke-opacity="0.55"/>
+    <circle cx="1215" cy="50" r="125" fill="none" stroke="#C5A88A" stroke-opacity="0.35"/>
+  </g>
+  <g id="topbar">
+    <line x1="56" y1="72" x2="1224" y2="72" stroke="#C5A88A" stroke-opacity="0.28"/>
+    <rect x="56" y="19" width="34" height="34" fill="none" stroke="#C5A88A"/>
+    <text x="73" y="41" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-size="12" font-weight="bold" letter-spacing="1" fill="#C5A88A">SN</text>
+    <text x="102" y="42" font-family="Archivo, Arial, sans-serif" font-size="14" font-weight="bold" letter-spacing="0.6" fill="#D7D4CF">[SEU NOME] <tspan fill="#C5A88A" font-weight="normal">/ PORTFÓLIO</tspan></text>
+    <text x="960" y="43" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-size="11" font-weight="bold" letter-spacing="1.7" fill="#BDB9AE">SOBRE</text>
+    <text x="1055" y="43" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-size="11" font-weight="bold" letter-spacing="1.7" fill="#D48D70">PROJETOS</text>
+    <rect x="1005" y="69" width="100" height="3" fill="#D48D70"/>
+    <text x="1160" y="43" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-size="11" font-weight="bold" letter-spacing="1.7" fill="#BDB9AE">CONTATO</text>
+  </g>
+  <g id="heading">
+    <text x="56" y="110" font-family="Archivo, Arial, sans-serif" font-size="10" font-weight="bold" letter-spacing="2.2" fill="#C5A88A">02 — PORTFÓLIO</text>
+    <text x="56" y="164" font-family="Anton, Impact, sans-serif" font-size="64" fill="#D7D4CF">MEUS <tspan fill="#D48D70">PROJETOS.</tspan></text>
+    <text x="56" y="196" font-family="Archivo, Arial, sans-serif" font-size="14" fill="#BDB9AE">Cada ideia aparece com uma imagem de capa, uma descrição curta e os artefatos que a acompanham.</text>
+    <text x="1224" y="196" text-anchor="end" font-family="Archivo, Arial, sans-serif" font-size="11" fill="#BDB9AE">EXIBINDO 3 DE [N] PROJETOS</text>
+  </g>
+  <g id="filters">
+    <line x1="56" y1="222" x2="1224" y2="222" stroke="#C5A88A" stroke-opacity="0.28"/>
+    <g font-family="Archivo, Arial, sans-serif" font-size="10" font-weight="bold" letter-spacing="1.2">
+      <rect x="56" y="236" width="78" height="28" fill="none" stroke="#D48D70"/><text x="68" y="254" fill="#D48D70">TODOS</text>
+      <rect x="142" y="236" width="64" height="28" fill="none" stroke="#848477"/><text x="154" y="254" fill="#BDB9AE">WEB</text>
+      <rect x="214" y="236" width="78" height="28" fill="none" stroke="#848477"/><text x="226" y="254" fill="#BDB9AE">MOBILE</text>
+      <rect x="300" y="236" width="104" height="28" fill="none" stroke="#848477"/><text x="312" y="254" fill="#BDB9AE">IDENTIDADE</text>
+    </g>
+    <text x="1224" y="254" text-anchor="end" font-family="Archivo, Arial, sans-serif" font-size="11" fill="#BDB9AE">ORDENAR: MAIS RECENTES ▾</text>
+    <line x1="56" y1="278" x2="1224" y2="278" stroke="#C5A88A" stroke-opacity="0.28"/>
+  </g>
+  <text id="vertical-label" transform="translate(1262,460) rotate(-90)" font-family="Anton, Impact, sans-serif" font-size="22" letter-spacing="2" fill="#D48D70">LATEST WORKS</text>
+  <g id="project-card-1">
+    <rect x="56" y="294" width="374" height="430" fill="#22211F" stroke="#C5A88A" stroke-opacity="0.28"/>
+    <rect x="57" y="295" width="372" height="150" fill="url(#hatch)" stroke="#C5A88A" stroke-dasharray="5 4"/>
+    <rect x="198" y="357" width="90" height="24" fill="#171618" stroke="#C5A88A"/>
+    <text x="243" y="373" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-size="9" letter-spacing="1.4" fill="#C5A88A">IMAGEM DO PROJETO</text>
+    <text x="72" y="472" font-family="Archivo, Arial, sans-serif" font-size="9" font-weight="bold" letter-spacing="1.6" fill="#C5A88A">PRODUTO DIGITAL · WEB</text>
+    <text x="72" y="500" font-family="Anton, Impact, sans-serif" font-size="22" fill="#D7D4CF">[NOME DO PROJETO 1]</text>
+    <text x="72" y="526" font-family="Archivo, Arial, sans-serif" font-size="12" fill="#BDB9AE">Plataforma para [público] encontrar e acompanhar [tipo de conteúdo].</text>
+    <text x="72" y="546" font-family="Archivo, Arial, sans-serif" font-size="12" fill="#BDB9AE">Foquei em [problema resolvido] e em uma navegação que</text>
+    <text x="72" y="566" font-family="Archivo, Arial, sans-serif" font-size="12" fill="#BDB9AE">funciona sem explicação.</text>
+    <line x1="72" y1="588" x2="414" y2="588" stroke="#C5A88A" stroke-opacity="0.28" stroke-dasharray="4 4"/>
+    <text x="72" y="608" font-family="Archivo, Arial, sans-serif" font-size="9" font-weight="bold" letter-spacing="1.8" fill="#C5A88A">ARTEFATOS</text>
+    <g font-family="Archivo, Arial, sans-serif" font-size="9" letter-spacing="0.8" fill="#BDB9AE">
+      <rect x="72" y="620" width="96" height="24" fill="#22211F" stroke="#C5A88A" stroke-opacity="0.28"/><text x="82" y="636">▢ PROTÓTIPO</text>
+      <rect x="176" y="620" width="124" height="24" fill="#22211F" stroke="#C5A88A" stroke-opacity="0.28"/><text x="186" y="636">▢ DESIGN SYSTEM</text>
+      <rect x="308" y="620" width="72" height="24" fill="#22211F" stroke="#C5A88A" stroke-opacity="0.28"/><text x="318" y="636">▢ PRINTS</text>
+    </g>
+    <line x1="57" y1="690" x2="429" y2="690" stroke="#C5A88A" stroke-opacity="0.28"/>
+    <text x="72" y="710" font-family="Archivo, Arial, sans-serif" font-size="10" fill="#BDB9AE">[ano] · [função]</text>
+    <text x="414" y="710" text-anchor="end" font-family="Archivo, Arial, sans-serif" font-size="10" font-weight="bold" letter-spacing="1.2" fill="#D48D70">VER DETALHES →</text>
+  </g>
+  <g id="project-card-2">
+    <rect x="452" y="294" width="374" height="430" fill="#22211F" stroke="#C5A88A" stroke-opacity="0.28"/>
+    <rect x="453" y="295" width="372" height="150" fill="url(#hatch)" stroke="#C5A88A" stroke-dasharray="5 4"/>
+    <rect x="594" y="357" width="90" height="24" fill="#171618" stroke="#C5A88A"/>
+    <text x="639" y="373" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-size="9" letter-spacing="1.4" fill="#C5A88A">IMAGEM DO PROJETO</text>
+    <text x="468" y="472" font-family="Archivo, Arial, sans-serif" font-size="9" font-weight="bold" letter-spacing="1.6" fill="#C5A88A">APLICATIVO · MOBILE</text>
+    <text x="468" y="500" font-family="Anton, Impact, sans-serif" font-size="22" fill="#D7D4CF">[NOME DO PROJETO 2]</text>
+    <text x="468" y="526" font-family="Archivo, Arial, sans-serif" font-size="12" fill="#BDB9AE">App de [domínio] com foco em [objetivo]. O desafio era reduzir</text>
+    <text x="468" y="546" font-family="Archivo, Arial, sans-serif" font-size="12" fill="#BDB9AE">[número] etapas em um fluxo de uso que as pessoas</text>
+    <text x="468" y="566" font-family="Archivo, Arial, sans-serif" font-size="12" fill="#BDB9AE">repetem todos os dias.</text>
+    <line x1="468" y1="588" x2="810" y2="588" stroke="#C5A88A" stroke-opacity="0.28" stroke-dasharray="4 4"/>
+    <text x="468" y="608" font-family="Archivo, Arial, sans-serif" font-size="9" font-weight="bold" letter-spacing="1.8" fill="#C5A88A">ARTEFATOS</text>
+    <g font-family="Archivo, Arial, sans-serif" font-size="9" letter-spacing="0.8" fill="#BDB9AE">
+      <rect x="468" y="620" width="80" height="24" fill="#22211F" stroke="#C5A88A" stroke-opacity="0.28"/><text x="478" y="636">▢ FLUXOS</text>
+      <rect x="556" y="620" width="76" height="24" fill="#22211F" stroke="#C5A88A" stroke-opacity="0.28"/><text x="566" y="636">▢ TELAS</text>
+      <rect x="640" y="620" width="136" height="24" fill="#22211F" stroke="#C5A88A" stroke-opacity="0.28"/><text x="650" y="636">▢ ESPECIFICAÇÃO</text>
+    </g>
+    <line x1="453" y1="690" x2="825" y2="690" stroke="#C5A88A" stroke-opacity="0.28"/>
+    <text x="468" y="710" font-family="Archivo, Arial, sans-serif" font-size="10" fill="#BDB9AE">[ano] · [função]</text>
+    <text x="810" y="710" text-anchor="end" font-family="Archivo, Arial, sans-serif" font-size="10" font-weight="bold" letter-spacing="1.2" fill="#D48D70">VER DETALHES →</text>
+  </g>
+  <g id="project-card-3">
+    <rect x="848" y="294" width="374" height="430" fill="#22211F" stroke="#C5A88A" stroke-opacity="0.28"/>
+    <rect x="849" y="295" width="372" height="150" fill="url(#hatch)" stroke="#C5A88A" stroke-dasharray="5 4"/>
+    <rect x="990" y="357" width="90" height="24" fill="#171618" stroke="#C5A88A"/>
+    <text x="1035" y="373" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-size="9" letter-spacing="1.4" fill="#C5A88A">IMAGEM DO PROJETO</text>
+    <text x="864" y="472" font-family="Archivo, Arial, sans-serif" font-size="9" font-weight="bold" letter-spacing="1.6" fill="#C5A88A">IDENTIDADE VISUAL</text>
+    <text x="864" y="500" font-family="Anton, Impact, sans-serif" font-size="22" fill="#D7D4CF">[NOME DO PROJETO 3]</text>
+    <text x="864" y="526" font-family="Archivo, Arial, sans-serif" font-size="12" fill="#BDB9AE">Identidade para [evento ou marca], com sistema de cores,</text>
+    <text x="864" y="546" font-family="Archivo, Arial, sans-serif" font-size="12" fill="#BDB9AE">tipografia e aplicações impressas e digitais pensadas</text>
+    <text x="864" y="566" font-family="Archivo, Arial, sans-serif" font-size="12" fill="#BDB9AE">para [contexto].</text>
+    <line x1="864" y1="588" x2="1206" y2="588" stroke="#C5A88A" stroke-opacity="0.28" stroke-dasharray="4 4"/>
+    <text x="864" y="608" font-family="Archivo, Arial, sans-serif" font-size="9" font-weight="bold" letter-spacing="1.8" fill="#C5A88A">ARTEFATOS</text>
+    <g font-family="Archivo, Arial, sans-serif" font-size="9" letter-spacing="0.8" fill="#BDB9AE">
+      <rect x="864" y="620" width="100" height="24" fill="#22211F" stroke="#C5A88A" stroke-opacity="0.28"/><text x="874" y="636">▢ LOGOTIPO</text>
+      <rect x="972" y="620" width="112" height="24" fill="#22211F" stroke="#C5A88A" stroke-opacity="0.28"/><text x="982" y="636">▢ GUIA VISUAL</text>
+      <rect x="1092" y="620" width="112" height="24" fill="#22211F" stroke="#C5A88A" stroke-opacity="0.28"/><text x="1102" y="636">▢ APLICAÇÕES</text>
+    </g>
+    <line x1="849" y1="690" x2="1221" y2="690" stroke="#C5A88A" stroke-opacity="0.28"/>
+    <text x="864" y="710" font-family="Archivo, Arial, sans-serif" font-size="10" fill="#BDB9AE">[ano] · [função]</text>
+    <text x="1206" y="710" text-anchor="end" font-family="Archivo, Arial, sans-serif" font-size="10" font-weight="bold" letter-spacing="1.2" fill="#D48D70">VER DETALHES →</text>
+  </g>
+  <g id="footer">
+    <line x1="56" y1="846" x2="1224" y2="846" stroke="#C5A88A" stroke-opacity="0.28"/>
+    <text x="56" y="872" font-family="Archivo, Arial, sans-serif" font-size="10" letter-spacing="1.2" fill="#C5A88A">© 2026 [SEU NOME]</text>
+    <text x="1224" y="872" text-anchor="end" font-family="Archivo, Arial, sans-serif" font-size="10" letter-spacing="1.2" fill="#C5A88A">WIREFRAME · ABA PROJETOS · 1280 × 900</text>
+  </g>
+</svg>

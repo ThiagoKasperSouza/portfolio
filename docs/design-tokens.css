@@ -1,0 +1,69 @@
+/* Design tokens — Portfólio v0.1
+   Paleta amostrada de image#2 (retrato); direção visual de image#1. */
+
+:root {
+  /* Cor — fundamentos (amostrados do retrato) */
+  --color-ink: #171618;
+  --color-ink-deep: #131010;
+  --color-ink-soft: #1B1A1C;
+  --color-cream: #D7D4CF;
+  --color-sand: #C5A88A;
+  --color-clay: #D48D70;
+  --color-clay-dark: #A98662;
+  --color-skin-shadow: #8F644A;
+  --color-olive: #595B49;
+  --color-stone: #848477;
+  --color-mist: #BDB9AE;
+  --color-umber: #373024;
+
+  /* Cor — derivados */
+  --color-raised: #22211F;
+  --color-line: rgba(197, 168, 138, 0.28);
+
+  /* Cor — papéis semânticos */
+  --bg-canvas: var(--color-ink);
+  --bg-deep: var(--color-ink-deep);
+  --bg-raised: var(--color-raised);
+  --bg-surface: var(--color-olive);
+  --text-primary: var(--color-cream);
+  --text-secondary: var(--color-mist);
+  --text-on-accent: var(--color-ink);
+  --border-subtle: var(--color-line);
+  --border-strong: var(--color-stone);
+  --accent: var(--color-clay);
+  --accent-hover: var(--color-clay-dark);
+  --accent-quiet: var(--color-sand);
+
+  /* Tipografia */
+  --font-display: 'Anton', Impact, 'Arial Narrow', sans-serif;
+  --font-body: 'Archivo', Arial, sans-serif;
+  --size-display: clamp(56px, 14vw, 150px);
+  --size-h1: clamp(40px, 7vw, 76px);
+  --size-h3: 24px;
+  --size-body: 15px;
+  --size-label: 11px;
+  --tracking-label: 0.18em;
+  --leading-body: 1.5;
+
+  /* Espaçamento — base 8px */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-24: 96px;
+
+  /* Forma e grade */
+  --radius-none: 0;
+  --border-hairline: 1px;
+  --container-max: 1180px;
+  --grid-columns: 12;
+  --grid-gutter: 24px;
+
+  /* Movimento */
+  --duration-fast: 140ms;
+  --ease-standard: cubic-bezier(0.2, 0, 0.2, 1);
+}

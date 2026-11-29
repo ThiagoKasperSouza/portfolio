@@ -1,0 +1,82 @@
+{
+  "v": 1,
+  "title": "Wireframe — Portfólio",
+  "pages": [
+    { "id": "desktop", "name": "Desktop · 1280" },
+    { "id": "mobile", "name": "Mobile · 390" }
+  ],
+  "boards": {
+    "boards/sobre.html": {
+      "x": 0,
+      "y": 0,
+      "w": 1280,
+      "h": 900,
+      "title": "Aba Sobre — desktop",
+      "page": "desktop"
+    },
+    "boards/projetos.html": {
+      "x": 1360,
+      "y": 0,
+      "w": 1280,
+      "h": 900,
+      "title": "Aba Projetos — desktop",
+      "page": "desktop"
+    },
+    "boards/contato.html": {
+      "x": 2720,
+      "y": 0,
+      "w": 1280,
+      "h": 900,
+      "title": "Aba Contato — desktop",
+      "page": "desktop"
+    },
+    "boards/mobile-sobre.html": {
+      "x": 0,
+      "y": 0,
+      "w": 390,
+      "h": 844,
+      "title": "Aba Sobre — mobile",
+      "page": "mobile"
+    },
+    "boards/mobile-projetos.html": {
+      "x": 470,
+      "y": 0,
+      "w": 390,
+      "h": 844,
+      "title": "Aba Projetos — mobile",
+      "page": "mobile"
+    },
+    "boards/mobile-contato.html": {
+      "x": 940,
+      "y": 0,
+      "w": 390,
+      "h": 844,
+      "title": "Aba Contato — mobile",
+      "page": "mobile"
+    }
+  },
+  "order": [
+    "boards/sobre.html",
+    "boards/projetos.html",
+    "boards/contato.html",
+    "boards/mobile-sobre.html",
+    "boards/mobile-projetos.html",
+    "boards/mobile-contato.html"
+  ],
+  "notes": {
+    "title-desktop": {
+      "type": "title",
+      "x": 0,
+      "y": -130,
+      "text": "Desktop · 1280 × 900 · cada board = estado de uma aba",
+      "page": "desktop"
+    },
+    "title-mobile": {
+      "type": "title",
+      "x": 0,
+      "y": -130,
+      "text": "Mobile · 390 × 844 · navegação colapsada em menu",
+      "page": "mobile"
+    }
+  }
+}

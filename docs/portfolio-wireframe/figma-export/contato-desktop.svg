@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="900" viewBox="0 0 1280 900">
+  <defs>
+    <pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(135)">
+      <rect width="10" height="10" fill="#131010"/>
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#C5A88A" stroke-opacity="0.42" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <g id="background">
+    <rect width="1280" height="900" fill="#171618"/>
+    <circle cx="1220" cy="50" r="210" fill="none" stroke="#C5A88A" stroke-opacity="0.55"/>
+    <circle cx="1215" cy="50" r="125" fill="none" stroke="#C5A88A" stroke-opacity="0.35"/>
+  </g>
+  <g id="topbar">
+    <line x1="56" y1="72" x2="1224" y2="72" stroke="#C5A88A" stroke-opacity="0.28"/>
+    <rect x="56" y="19" width="34" height="34" fill="none" stroke="#C5A88A"/>
+    <text x="73" y="41" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-size="12" font-weight="bold" letter-spacing="1" fill="#C5A88A">SN</text>
+    <text x="102" y="42" font-family="Archivo, Arial, sans-serif" font-size="14" font-weight="bold" letter-spacing="0.6" fill="#D7D4CF">[SEU NOME] <tspan fill="#C5A88A" font-weight="normal">/ PORTFÓLIO</tspan></text>
+    <text x="960" y="43" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-size="11" font-weight="bold" letter-spacing="1.7" fill="#BDB9AE">SOBRE</text>
+    <text x="1055" y="43" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-size="11" font-weight="bold" letter-spacing="1.7" fill="#BDB9AE">PROJETOS</text>
+    <text x="1160" y="43" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-size="11" font-weight="bold" letter-spacing="1.7" fill="#D48D70">CONTATO</text>
+    <rect x="1112" y="69" width="96" height="3" fill="#D48D70"/>
+  </g>
+  <g id="heading">
+    <text x="56" y="110" font-family="Archivo, Arial, sans-serif" font-size="10" font-weight="bold" letter-spacing="2.2" fill="#C5A88A">03 — CONTATO</text>
+    <text x="56" y="164" font-family="Anton, Impact, sans-serif" font-size="64" fill="#D7D4CF">VAMOS <tspan fill="#D48D70">CONVERSAR?</tspan></text>
+    <text x="56" y="196" font-family="Archivo, Arial, sans-serif" font-size="14" fill="#BDB9AE">Tem uma ideia, uma vaga ou uma pergunta? Deixe uma mensagem ou me encontre em um dos canais abaixo.</text>
+  </g>
+  <g id="channels">
+    <text x="56" y="252" font-family="Anton, Impact, sans-serif" font-size="24" fill="#D7D4CF">CANAIS</text>
+    <g font-family="Archivo, Arial, sans-serif">
+      <rect x="56" y="270" width="400" height="54" fill="#22211F" stroke="#C5A88A" stroke-opacity="0.28"/>
+      <rect x="70" y="282" width="30" height="30" fill="none" stroke="#C5A88A"/><text x="85" y="302" text-anchor="middle" font-size="11" font-weight="bold" fill="#C5A88A">@</text>
+      <text x="116" y="294" font-size="12" font-weight="bold" letter-spacing="0.6" fill="#D7D4CF">E-MAIL</text><text x="116" y="311" font-size="11" fill="#BDB9AE">[seu@email.com]</text>
+      <rect x="56" y="334" width="400" height="54" fill="#22211F" stroke="#C5A88A" stroke-opacity="0.28"/>
+      <rect x="70" y="346" width="30" height="30" fill="none" stroke="#C5A88A"/><text x="85" y="366" text-anchor="middle" font-size="11" font-weight="bold" fill="#C5A88A">in</text>
+      <text x="116" y="358" font-size="12" font-weight="bold" letter-spacing="0.6" fill="#D7D4CF">LINKEDIN</text><text x="116" y="375" font-size="11" fill="#BDB9AE">[linkedin.com/in/seu-perfil]</text>
+      <rect x="56" y="398" width="400" height="54" fill="#22211F" stroke="#C5A88A" stroke-opacity="0.28"/>
+      <rect x="70" y="410" width="30" height="30" fill="none" stroke="#C5A88A"/><text x="85" y="430" text-anchor="middle" font-size="11" font-weight="bold" fill="#C5A88A">gh</text>
+      <text x="116" y="422" font-size="12" font-weight="bold" letter-spacing="0.6" fill="#D7D4CF">GITHUB</text><text x="116" y="439" font-size="11" fill="#BDB9AE">[github.com/seu-usuario]</text>
+      <rect x="56" y="462" width="400" height="54" fill="#22211F" stroke="#C5A88A" stroke-opacity="0.28"/>
+      <rect x="70" y="474" width="30" height="30" fill="none" stroke="#C5A88A"/><text x="85" y="494" text-anchor="middle" font-size="11" font-weight="bold" fill="#C5A88A">◎</text>
+      <text x="116" y="486" font-size="12" font-weight="bold" letter-spacing="0.6" fill="#D7D4CF">LOCALIZAÇÃO</text><text x="116" y="503" font-size="11" fill="#BDB9AE">[Cidade, País] · [fuso horário]</text>
+      <text x="56" y="548" font-size="11" fill="#BDB9AE">Resposta em até [prazo] dias úteis.</text>
+    </g>
+  </g>
+  <g id="form">
+    <text x="520" y="252" font-family="Anton, Impact, sans-serif" font-size="24" fill="#D7D4CF">OU ESCREVA AQUI</text>
+    <rect x="520" y="270" width="704" height="410" fill="#22211F" stroke="#C5A88A" stroke-opacity="0.28"/>
+    <g font-family="Archivo, Arial, sans-serif">
+      <text x="544" y="302" font-size="9" font-weight="bold" letter-spacing="1.8" fill="#C5A88A">NOME</text>
+      <line x1="544" y1="326" x2="1200" y2="326" stroke="#848477"/><text x="544" y="318" font-size="13" fill="#848477">Seu nome</text>
+      <text x="544" y="360" font-size="9" font-weight="bold" letter-spacing="1.8" fill="#C5A88A">E-MAIL</text>
+      <line x1="544" y1="384" x2="1200" y2="384" stroke="#848477"/><text x="544" y="376" font-size="13" fill="#848477">voce@empresa.com</text>
+      <text x="544" y="418" font-size="9" font-weight="bold" letter-spacing="1.8" fill="#C5A88A">ASSUNTO</text>
+      <line x1="544" y1="442" x2="1200" y2="442" stroke="#848477"/><text x="544" y="434" font-size="13" fill="#848477">Sobre o que vamos falar?</text>
+      <text x="544" y="476" font-size="9" font-weight="bold" letter-spacing="1.8" fill="#C5A88A">MENSAGEM</text>
+      <line x1="544" y1="556" x2="1200" y2="556" stroke="#848477"/><text x="544" y="496" font-size="13" fill="#848477">Conte um pouco sobre o projeto...</text>
+      <rect x="544" y="578" width="170" height="40" fill="#D48D70"/>
+      <text x="562" y="603" font-size="11" font-weight="bold" letter-spacing="1.4" fill="#171618">ENVIAR MENSAGEM</text>
+      <text x="544" y="652" font-size="11" fill="#BDB9AE">Ao enviar, você concorda em ser contatado por e-mail.</text>
+    </g>
+  </g>
+  <g id="footer">
+    <line x1="56" y1="846" x2="1224" y2="846" stroke="#C5A88A" stroke-opacity="0.28"/>
+    <text x="56" y="872" font-family="Archivo, Arial, sans-serif" font-size="10" letter-spacing="1.2" fill="#C5A88A">© 2026 [SEU NOME]</text>
+    <text x="1224" y="872" text-anchor="end" font-family="Archivo, Arial, sans-serif" font-size="10" letter-spacing="1.2" fill="#C5A88A">WIREFRAME · ABA CONTATO · 1280 × 900</text>
+  </g>
+</svg>

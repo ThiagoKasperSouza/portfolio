@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <title>Aba Contato — desktop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/design-tokens.css">
+  <link rel="stylesheet" href="../assets/wireframe.css">
+</head>
+<body>
+  <div class="wf-root">
+    <header class="wf-topbar">
+      <div class="wf-brand">
+        <div class="wf-brand-mark">SN</div>
+        <div class="wf-brand-name">[Seu nome] <span>/ portfólio</span></div>
+      </div>
+      <nav class="wf-nav" aria-label="Navegação principal">
+        <a class="wf-tab" href="sobre.html">Sobre</a>
+        <a class="wf-tab" href="projetos.html">Projetos</a>
+        <a class="wf-tab is-active" href="contato.html" aria-current="page">Contato</a>
+      </nav>
+    </header>
+
+    <main class="wf-main">
+      <p class="wf-eyebrow">03 — Contato</p>
+      <h1 class="wf-h1">Vamos <span class="wf-accent-text">conversar?</span></h1>
+      <p class="wf-lead">Tem uma ideia, uma vaga ou uma pergunta? Deixe uma mensagem ou me encontre em um dos canais abaixo.</p>
+
+      <div class="wf-contact-grid">
+        <section>
+          <h2 class="wf-h2">Canais</h2>
+          <div class="wf-contact-list">
+            <div class="wf-contact-row">
+              <span class="wf-contact-icon">@</span>
+              <div><b>E-mail</b><span>[seu@email.com]</span></div>
+            </div>
+            <div class="wf-contact-row">
+              <span class="wf-contact-icon">in</span>
+              <div><b>LinkedIn</b><span>[linkedin.com/in/seu-perfil]</span></div>
+            </div>
+            <div class="wf-contact-row">
+              <span class="wf-contact-icon">gh</span>
+              <div><b>GitHub</b><span>[github.com/seu-usuario]</span></div>
+            </div>
+            <div class="wf-contact-row">
+              <span class="wf-contact-icon">◎</span>
+              <div><b>Localização</b><span>[Cidade, País] · [fuso horário]</span></div>
+            </div>
+          </div>
+          <p class="wf-small" style="margin-top:16px">Resposta em até [prazo] dias úteis.</p>
+        </section>
+
+        <section>
+          <h2 class="wf-h2">Ou escreva aqui</h2>
+          <form class="wf-form" onsubmit="return false">
+            <div class="wf-field">
+              <label for="nome">Nome</label>
+              <input class="wf-input" id="nome" name="nome" type="text" placeholder="Seu nome">
+            </div>
+            <div class="wf-field">
+              <label for="email">E-mail</label>
+              <input class="wf-input" id="email" name="email" type="email" placeholder="voce@empresa.com">
+            </div>
+            <div class="wf-field">
+              <label for="assunto">Assunto</label>
+              <input class="wf-input" id="assunto" name="assunto" type="text" placeholder="Sobre o que vamos falar?">
+            </div>
+            <div class="wf-field">
+              <label for="mensagem">Mensagem</label>
+              <textarea class="wf-textarea" id="mensagem" name="mensagem" placeholder="Conte um pouco sobre o projeto..."></textarea>
+            </div>
+            <button class="wf-btn wf-btn--accent" type="submit">Enviar mensagem</button>
+            <p class="wf-small wf-form-note">Ao enviar, você concorda em ser contatado por e-mail.</p>
+          </form>
+        </section>
+      </div>
+    </main>
+
+    <footer class="wf-footer">
+      <span>© 2026 [Seu nome]</span>
+      <span>Wireframe · aba Contato · 1280 × 900</span>
+    </footer>
+  </div>
+</body>
+</html>

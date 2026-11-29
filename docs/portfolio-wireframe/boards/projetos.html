@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <title>Aba Projetos — desktop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/design-tokens.css">
+  <link rel="stylesheet" href="../assets/wireframe.css">
+</head>
+<body>
+  <div class="wf-root">
+    <header class="wf-topbar">
+      <div class="wf-brand">
+        <div class="wf-brand-mark">SN</div>
+        <div class="wf-brand-name">[Seu nome] <span>/ portfólio</span></div>
+      </div>
+      <nav class="wf-nav" aria-label="Navegação principal">
+        <a class="wf-tab" href="sobre.html">Sobre</a>
+        <a class="wf-tab is-active" href="projetos.html" aria-current="page">Projetos</a>
+        <a class="wf-tab" href="contato.html">Contato</a>
+      </nav>
+    </header>
+
+    <main class="wf-main">
+      <span class="wf-vertical" aria-hidden="true">Latest works</span>
+      <div class="wf-projects-head">
+        <div>
+          <p class="wf-eyebrow">02 — Portfólio</p>
+          <h1 class="wf-h1" style="margin-bottom:6px">Meus <span class="wf-accent-text">projetos.</span></h1>
+          <p class="wf-lead">Cada ideia aparece com uma imagem de capa, uma descrição curta e os artefatos que a acompanham.</p>
+        </div>
+        <span class="wf-small">Exibindo 3 de [n] projetos</span>
+      </div>
+
+      <div class="wf-filter-bar">
+        <div class="wf-chips">
+          <span class="wf-chip is-active">Todos</span>
+          <span class="wf-chip">Web</span>
+          <span class="wf-chip">Mobile</span>
+          <span class="wf-chip">Identidade</span>
+        </div>
+        <span class="wf-small">Ordenar: mais recentes ▾</span>
+      </div>
+
+      <section class="wf-card-grid" aria-label="Lista de projetos">
+        <article class="wf-card">
+          <div class="wf-placeholder wf-card-image" role="img" aria-label="Imagem do projeto 1">
+            <span>Imagem do projeto</span>
+          </div>
+          <div class="wf-card-body">
+            <span class="wf-card-tag">Produto digital · Web</span>
+            <h2 class="wf-h3">[Nome do projeto 1]</h2>
+            <p class="wf-card-desc">Plataforma para [público] encontrar e acompanhar [tipo de conteúdo]. Foquei em [problema resolvido] e em uma navegação que funciona sem explicação.</p>
+            <div class="wf-artifacts">
+              <p class="wf-artifacts-title">Artefatos</p>
+              <div class="wf-chips">
+                <span class="wf-chip wf-chip-file"><i class="wf-file-icon"></i> Protótipo</span>
+                <span class="wf-chip wf-chip-file"><i class="wf-file-icon"></i> Design system</span>
+                <span class="wf-chip wf-chip-file"><i class="wf-file-icon"></i> Prints</span>
+              </div>
+            </div>
+          </div>
+          <div class="wf-card-foot">
+            <span class="wf-small">[ano] · [função]</span>
+            <a class="wf-link" href="contato.html">Ver detalhes →</a>
+          </div>
+        </article>
+
+        <article class="wf-card">
+          <div class="wf-placeholder wf-card-image" role="img" aria-label="Imagem do projeto 2">
+            <span>Imagem do projeto</span>
+          </div>
+          <div class="wf-card-body">
+            <span class="wf-card-tag">Aplicativo · Mobile</span>
+            <h2 class="wf-h3">[Nome do projeto 2]</h2>
+            <p class="wf-card-desc">App de [domínio] com foco em [objetivo]. O desafio era reduzir [número] etapas em um fluxo de uso que as pessoas repetem todos os dias.</p>
+            <div class="wf-artifacts">
+              <p class="wf-artifacts-title">Artefatos</p>
+              <div class="wf-chips">
+                <span class="wf-chip wf-chip-file"><i class="wf-file-icon"></i> Fluxos</span>
+                <span class="wf-chip wf-chip-file"><i class="wf-file-icon"></i> Telas</span>
+                <span class="wf-chip wf-chip-file"><i class="wf-file-icon"></i> Especificação</span>
+              </div>
+            </div>
+          </div>
+          <div class="wf-card-foot">
+            <span class="wf-small">[ano] · [função]</span>
+            <a class="wf-link" href="contato.html">Ver detalhes →</a>
+          </div>
+        </article>
+
+        <article class="wf-card">
+          <div class="wf-placeholder wf-card-image" role="img" aria-label="Imagem do projeto 3">
+            <span>Imagem do projeto</span>
+          </div>
+          <div class="wf-card-body">
+            <span class="wf-card-tag">Identidade visual</span>
+            <h2 class="wf-h3">[Nome do projeto 3]</h2>
+            <p class="wf-card-desc">Identidade para [evento ou marca], com sistema de cores, tipografia e aplicações impressas e digitais pensadas para [contexto].</p>
+            <div class="wf-artifacts">
+              <p class="wf-artifacts-title">Artefatos</p>
+              <div class="wf-chips">
+                <span class="wf-chip wf-chip-file"><i class="wf-file-icon"></i> Logotipo</span>
+                <span class="wf-chip wf-chip-file"><i class="wf-file-icon"></i> Guia visual</span>
+                <span class="wf-chip wf-chip-file"><i class="wf-file-icon"></i> Aplicações</span>
+              </div>
+            </div>
+          </div>
+          <div class="wf-card-foot">
+            <span class="wf-small">[ano] · [função]</span>
+            <a class="wf-link" href="contato.html">Ver detalhes →</a>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer class="wf-footer">
+      <span>© 2026 [Seu nome]</span>
+      <span>Wireframe · aba Projetos · 1280 × 900</span>
+    </footer>
+  </div>
+</body>
+</html>
