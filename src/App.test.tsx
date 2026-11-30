@@ -28,7 +28,7 @@ describe('navegação', () => {
   it('exibe o retrato real no hero, sem placeholder', () => {
     const { container } = renderAt('/')
 
-    const portrait = screen.getByRole('img', { name: 'Retrato de [Seu nome]' })
+    const portrait = screen.getByRole('img', { name: /retrato de/i })
     expect(portrait.tagName).toBe('IMG')
     expect(portrait).toHaveClass('portrait-image')
     expect(container.querySelector('.photo-placeholder')).toBeNull()
@@ -43,7 +43,7 @@ describe('navegação', () => {
 
     await user.click(screen.getByRole('link', { name: 'Contato' }))
     expect(screen.getByRole('heading', { level: 1, name: /vamos\s*conversar/i })).toBeInTheDocument()
-    expect(screen.getByRole('button', { name: /enviar mensagem/i })).toBeInTheDocument()
+    expect(screen.getByRole('link', { name: /enviar mensagem/i })).toBeInTheDocument()
   })
 
   it('redireciona rotas desconhecidas para a aba Sobre', () => {
@@ -93,36 +93,27 @@ describe('projetos', () => {
 })
 
 describe('contato', () => {
-  it('valida os campos obrigatórios e o formato do e-mail', async () => {
-    const user = userEvent.setup()
+  it('oferece um link mailto com assunto padrão', () => {
     renderAt('/contato')
 
-    await user.click(screen.getByRole('button', { name: /enviar mensagem/i }))
+    const link = screen.getByRole('link', { name: /enviar mensagem/i })
+    expect(link).toHaveAttribute('href', expect.stringContaining('mailto:'))
 
-    expect(screen.getByText('Informe seu nome.')).toBeInTheDocument()
-    expect(screen.getByText('Informe seu e-mail.')).toBeInTheDocument()
-    expect(screen.getByText('Informe o assunto.')).toBeInTheDocument()
-    expect(screen.getByText('Escreva uma mensagem.')).toBeInTheDocument()
-    expect(screen.queryByRole('status')).not.toBeInTheDocument()
-
-    await user.type(screen.getByLabelText(/e-mail/i), 'email-invalido')
-    await user.click(screen.getByRole('button', { name: /enviar mensagem/i }))
-    expect(screen.getByText('Informe um e-mail válido.')).toBeInTheDocument()
+    const url = new URL(link.getAttribute('href') ?? '')
+    expect(url.searchParams.get('subject')).toBe('[Assunto]')
   })
 
-  it('confirma o envio e limpa o formulário quando os dados são válidos', async () => {
+  it('preenche o mailto com assunto e corpo digitados', async () => {
     const user = userEvent.setup()
     renderAt('/contato')
 
     await user.type(screen.getByLabelText(/^nome$/i), 'Ana Lima')
-    await user.type(screen.getByLabelText(/e-mail/i), 'ana@example.com')
     await user.type(screen.getByLabelText(/assunto/i), 'Novo projeto')
     await user.type(screen.getByLabelText(/mensagem/i), 'Gostaria de conversar sobre um site.')
-    await user.click(screen.getByRole('button', { name: /enviar mensagem/i }))
 
-    expect(screen.getByRole('status')).toHaveTextContent('Mensagem enviada. Obrigado, Ana Lima!')
-    expect(screen.getByLabelText(/^nome$/i)).toHaveValue('')
-    expect(screen.getByLabelText(/e-mail/i)).toHaveValue('')
-    expect(screen.queryByText('Informe seu nome.')).not.toBeInTheDocument()
+    const url = new URL(screen.getByRole('link', { name: /enviar mensagem/i }).getAttribute('href') ?? '')
+    expect(url.searchParams.get('subject')).toBe('Novo projeto')
+    expect(url.searchParams.get('body')).toContain('Nome: Ana Lima')
+    expect(url.searchParams.get('body')).toContain('Gostaria de conversar sobre um site.')
   })
 })

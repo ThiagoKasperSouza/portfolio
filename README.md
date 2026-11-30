@@ -41,6 +41,8 @@ npm run test:watch
 
 Os conteúdos entre colchetes (`[Seu nome]`, `[Nome do projeto 1]`, etc.) são placeholders do wireframe, mantidos para substituição.
 
+O botão de contato é um link `mailto:`. A constante `destination` em `src/components/organisms/ContactForm.tsx` guarda o e-mail de destino — troque `[seu@email.com]` pelo endereço real. O link já preenche assunto e corpo com o que foi digitado; não há envio via servidor.
+
 ## Deploy no Render
 
 ### Static Site (recomendado para este projeto)
