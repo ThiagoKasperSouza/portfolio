@@ -14,7 +14,7 @@ export function ContactChannels() {
       <ul className="contact-list">
         {channels.map((channel) => <ContactChannel key={channel.label} {...channel} />)}
       </ul>
-      <p className="small">Resposta em até [prazo] dias úteis.</p>
+      <p className="small">Resposta em até 2 dias úteis.</p>
     </section>
   )
 }
