@@ -25,6 +25,15 @@ describe('navegação', () => {
     expect(screen.getByRole('link', { name: /enviar mensagem/i })).toHaveAttribute('href', '/contato')
   })
 
+  it('exibe o retrato real no hero, sem placeholder', () => {
+    const { container } = renderAt('/')
+
+    const portrait = screen.getByRole('img', { name: 'Retrato de [Seu nome]' })
+    expect(portrait.tagName).toBe('IMG')
+    expect(portrait).toHaveClass('portrait-image')
+    expect(container.querySelector('.photo-placeholder')).toBeNull()
+  })
+
   it('navega entre as três abas', async () => {
     const user = userEvent.setup()
     renderAt('/')

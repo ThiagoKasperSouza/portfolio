@@ -6,8 +6,8 @@ export function SiteHeader() {
   return (
     <header className="topbar">
       <Link className="brand" to="/">
-        <span className="brand-mark" aria-hidden="true">SN</span>
-        <span className="brand-name">[Seu nome] <span>/ portfólio</span></span>
+        <span className="brand-mark" aria-hidden="true">TKS</span>
+        <span className="brand-name">Thiago Kasper de Souza <span>/ portfólio</span></span>
       </Link>
       <nav className="nav" aria-label="Navegação principal">
         <NavLink end to="/" className={navClass}>Sobre</NavLink>

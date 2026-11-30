@@ -1,3 +1,4 @@
+import portrait from '../assets/portrait.jpg'
 import { Accent } from '../components/atoms/Accent'
 import { ButtonLink } from '../components/molecules/ButtonLink'
 import { AboutDetails } from '../components/organisms/AboutDetails'
@@ -24,8 +25,8 @@ export function SobrePage() {
             <ButtonLink to="/contato" variant="ghost">Enviar mensagem</ButtonLink>
           </>
         }
-        imageLabel="Espaço reservado para foto"
-        visibleImageLabel="Foto / retrato"
+        imageSrc={portrait}
+        imageAlt="Retrato de [Seu nome]"
       />
       <AboutDetails />
       <StatsSection items={stats} />

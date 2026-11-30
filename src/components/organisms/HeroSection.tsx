@@ -1,18 +1,18 @@
 import type { ReactNode } from 'react'
 import { Eyebrow } from '../atoms/Eyebrow'
 import { DisplayHeading } from '../atoms/DisplayHeading'
-import { ImagePlaceholder } from '../atoms/ImagePlaceholder'
+import { PortraitImage } from '../atoms/PortraitImage'
 
 type Props = {
   eyebrow: string
   title: ReactNode
   description: string
   actions: ReactNode
-  imageLabel: string
-  visibleImageLabel?: string
+  imageSrc: string
+  imageAlt: string
 }
 
-export function HeroSection({ eyebrow, title, description, actions, imageLabel, visibleImageLabel }: Props) {
+export function HeroSection({ eyebrow, title, description, actions, imageSrc, imageAlt }: Props) {
   return (
     <section className="hero">
       <div className="hero-copy">
@@ -21,7 +21,7 @@ export function HeroSection({ eyebrow, title, description, actions, imageLabel, 
         <p className="lead">{description}</p>
         <div className="actions">{actions}</div>
       </div>
-      <ImagePlaceholder label={imageLabel} visibleLabel={visibleImageLabel} />
+      <PortraitImage src={imageSrc} alt={imageAlt} />
     </section>
   )
 }

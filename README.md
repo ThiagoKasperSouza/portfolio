@@ -30,6 +30,7 @@ npm run test:watch
 - `src/components/organisms/` — seções completas (cabeçalho, rodapé, hero, cards de projeto, formulário de contato).
 - `src/components/templates/` — layout do site e moldura das páginas.
 - `src/pages/` — SobrePage, ProjetosPage e ContatoPage, compostas pelos níveis acima.
+- `src/assets/portrait.jpg` — retrato usado no hero.
 - `src/data/projects.ts` — dados e filtros dos projetos.
 - `src/App.test.tsx` — testes de navegação, cards/filtros e formulário.
 - `eslint.config.js` — configuração plana do ESLint com TypeScript, react-hooks e react-refresh.
