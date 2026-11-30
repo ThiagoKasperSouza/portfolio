@@ -24,8 +24,12 @@ npm run test:watch
 ## Estrutura
 
 - `src/styles.css` — única folha de estilos; tokens em `:root`.
-- `src/App.tsx` — shell (cabeçalho, navegação, rodapé) e rotas.
-- `src/pages/` — Sobre, Projetos e Contato.
+- `src/App.tsx` — rotas; o shell vive em `components/templates/SiteLayout.tsx`.
+- `src/components/atoms/` — primitivos visuais (tipografia, botão, chips, campos, placeholder).
+- `src/components/molecules/` — combinações simples (listas de chips, campo de formulário, links de ação, item de estatística).
+- `src/components/organisms/` — seções completas (cabeçalho, rodapé, hero, cards de projeto, formulário de contato).
+- `src/components/templates/` — layout do site e moldura das páginas.
+- `src/pages/` — SobrePage, ProjetosPage e ContatoPage, compostas pelos níveis acima.
 - `src/data/projects.ts` — dados e filtros dos projetos.
 - `src/App.test.tsx` — testes de navegação, cards/filtros e formulário.
 - `eslint.config.js` — configuração plana do ESLint com TypeScript, react-hooks e react-refresh.
