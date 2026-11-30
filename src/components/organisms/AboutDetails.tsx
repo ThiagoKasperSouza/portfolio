@@ -2,7 +2,7 @@ import { SectionHeading } from '../atoms/SectionHeading'
 import { SectionLabel } from '../atoms/SectionLabel'
 import { SkillList } from '../molecules/SkillList'
 
-const skills = ['[Tecnologia 1]', '[Tecnologia 2]', '[Tecnologia 3]', '[Tecnologia 4]', '[Ferramenta de design]', '[Metodologia]']
+const skills = ['React', 'Angular', 'Python', 'Node.js','Java', 'Typescript', 'Docker','Metodologias Ágeis']
 
 export function AboutDetails() {
   return (
@@ -10,9 +10,9 @@ export function AboutDetails() {
       <div className="stack">
         <SectionHeading>Minha trajetória</SectionHeading>
         <p className="lead">
-          Comecei em [contexto inicial] e há [número] anos trabalho com [área]. Hoje atuo entre [disciplina A] e [disciplina B], cuidando do produto do primeiro rascunho até a entrega.
+          Comecei concluindo um técnico em Mecânica e há 3 anos trabalho com desenvolvimento de software. Hoje atuo no Frontend e Backend, cuidando do produto do primeiro rascunho até a entrega.
         </p>
-        <p className="lead">Fora do trabalho, me interesso por [hobby ou tema] e por como as pessoas usam ferramentas no dia a dia.</p>
+        <p className="lead">Fora do trabalho, me interesso pela cultura maker e por como as pessoas usam ferramentas no dia a dia.</p>
       </div>
       <div className="stack">
         <SectionLabel>Ferramentas e habilidades</SectionLabel>

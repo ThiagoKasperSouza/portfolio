@@ -2,9 +2,9 @@ import { SectionHeading } from '../atoms/SectionHeading'
 import { ContactChannel } from '../molecules/ContactChannel'
 
 const channels = [
-  { icon: '@', label: 'E-mail', value: '[seu@email.com]' },
-  { icon: 'in', label: 'LinkedIn', value: '[linkedin.com/in/seu-perfil]' },
-  { icon: 'gh', label: 'GitHub', value: '[github.com/seu-usuario]' },
+  { icon: '@', label: 'E-mail', value: 'thiagokaspersouza@gmail.com' },
+  { icon: 'in', label: 'LinkedIn', value: 'https://www.linkedin.com/in/thiago-kasper-de-souza-91318b433' },
+  { icon: 'gh', label: 'GitHub', value: 'https://github.com/ThiagoKasperSouza' },
 ]
 
 export function ContactChannels() {

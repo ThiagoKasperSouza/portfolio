@@ -2,6 +2,9 @@
 
 Site navegável derivado dos 6 frames do wireframe. React + Vite + TypeScript, com uma única folha de estilos (`src/styles.css`) que contém os design tokens no topo e todos os componentes.
 
+## Figma
+Disponível em: `https://www.figma.com/design/b2rp6wudEMCzFaV3BOivFJ/Portfolio?node-id=0-1&t=PPI4mC2M62aFNzhb-1`
+
 ## Rotas
 
 - `/` — Sobre
@@ -40,11 +43,25 @@ Os conteúdos entre colchetes (`[Seu nome]`, `[Nome do projeto 1]`, etc.) são p
 
 ## Deploy no Render
 
-O `Dockerfile` usa build multi-stage (Node 22) e serve o `dist` com nginx. O Render define a variável `PORT`, e o template em `docker/nginx.conf.template` faz o nginx escutar nela; as rotas do React Router caem no `index.html` via `try_files`.
+### Static Site (recomendado para este projeto)
 
-1. Crie um **Web Service** no Render apontando para este repositório.
-2. Selecione **Docker** como runtime de build (a imagem é construída a partir do `Dockerfile` da raiz).
-3. Não é preciso definir `PORT` — o Render injeta o valor. Opcionalmente, configure o health check com o caminho `/`.
+| Configuração | Valor |
+| --- | --- |
+| Branch | `main` |
+| Root Directory | **vazio** (não use `src/`) |
+| Build Command | `npm ci && npm run build` |
+| Publish Directory | `dist` |
+
+Depois, em **Settings → Redirects/Rewrites**, adicione uma regra: Source `/*`, Destination `/index.html`, Action **Rewrite**. Sem ela, um refresh em `/projetos` ou `/contato` retorna 404.
+
+O Render detecta e instala as dependências automaticamente; o `npm ci` no build command é explícito e não faz mal.
+
+### Web Service com Docker (alternativa)
+
+O `Dockerfile` usa build multi-stage (Node 22) e serve o `dist` com nginx; o `try_files` do nginx já resolve as rotas do React Router.
+
+1. Crie um **Web Service**, selecione **Docker** e deixe Root Directory vazio; o Dockerfile usado é o da raiz.
+2. Não há Build Command nem Publish Directory nesse modo, e não é preciso definir `PORT` — o Render injeta o valor. Health check: `/`.
 
 Para testar localmente:
 
