@@ -8,7 +8,7 @@ import { PageFrame } from '../components/templates/PageFrame'
 
 const stats = [
   { value: '03', label: 'Anos de experiência' },
-  { value: '+10', label: 'Projetos entregues' },
+  { value: '+10', label: 'Projetos em que contribuiu' },
   { value: '06', label: 'Clientes / times' },
 ]
 

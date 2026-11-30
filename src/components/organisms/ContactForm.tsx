@@ -7,7 +7,7 @@ type FieldName = 'nome' | 'email' | 'assunto' | 'mensagem'
 type FormValues = Record<FieldName, string>
 
 const emptyForm: FormValues = { nome: '', email: '', assunto: '', mensagem: '' }
-const destination = '[seu@email.com]'
+const destination = 'thiagokaspersouza@gmail.com'
 
 export function ContactForm() {
   const [values, setValues] = useState<FormValues>(emptyForm)
