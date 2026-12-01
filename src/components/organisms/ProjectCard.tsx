@@ -23,7 +23,13 @@ export function ProjectCard({ project }: { project: Project }) {
       </div>
       <div className="card-foot">
         <span className="small">{project.year} · {project.role}</span>
-        <DetailLink />
+        {project.repositoryUrl ? (
+          <a className="small" href={project.repositoryUrl} target="_blank" rel="noreferrer">
+            Repositório →
+          </a>
+        ) : (
+          <DetailLink />
+        )}
       </div>
     </li>
   )
