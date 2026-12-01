@@ -1,5 +1,5 @@
-export type Category = 'Web' | 'Mobile' | 'Identidade'
-export type Filter = 'Todos' | Category
+export type Category = string
+export type Filter = string
 
 export type Project = {
   id: string
@@ -9,6 +9,7 @@ export type Project = {
   description: string
   artifacts: Array<{ name: string; url: string }>
   repositoryUrl?: string | null
+  coverUrl?: string | null
   year: string
   role: string
 }

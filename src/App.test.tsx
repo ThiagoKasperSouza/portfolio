@@ -1,8 +1,40 @@
 import { render, screen, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { MemoryRouter } from 'react-router-dom'
-import { describe, expect, it } from 'vitest'
+import { describe, expect, it, vi } from 'vitest'
 import { AppRoutes } from './App'
+
+vi.mock('./lib/api', () => {
+  const projects = [
+    { id: 'plataforma-cursos', name: '[Nome do projeto 1]', category: 'Web', tag: 'Produto digital · Web', description: 'Plataforma para [público] encontrar e acompanhar [tipo de conteúdo]. Foquei em [problema resolvido] e em uma navegação que funciona sem explicação.', artifacts: ['Protótipo', 'Design system', 'Prints'], year: '[ano]', role: '[função]' },
+    { id: 'app-rotinas', name: '[Nome do projeto 2]', category: 'Mobile', tag: 'Aplicativo · Mobile', description: 'App de [domínio] com foco em [objetivo]. O desafio era reduzir [número] etapas em um fluxo de uso que as pessoas repetem todos os dias.', artifacts: ['Fluxos', 'Telas', 'Especificação'], year: '[ano]', role: '[função]' },
+    { id: 'identidade-evento', name: '[Nome do projeto 3]', category: 'Identidade', tag: 'Identidade visual', description: 'Identidade para [evento ou marca], com sistema de cores, tipografia e aplicações impressas e digitais pensadas para [contexto].', artifacts: ['Logotipo', 'Guia visual', 'Aplicações'], year: '[ano]', role: '[função]' },
+  ]
+  return {
+    fetchCategories: vi.fn().mockResolvedValue([
+      { id: 'web', name: 'Web', slug: 'web', order: 0, active: true },
+      { id: 'mobile', name: 'Mobile', slug: 'mobile', order: 1, active: true },
+      { id: 'identidade', name: 'Identidade', slug: 'identidade', order: 2, active: true },
+    ]),
+    fetchProjects: vi.fn().mockResolvedValue(
+      projects.map((project, index) => ({
+        id: project.id,
+        slug: project.id,
+        name: project.name,
+        category: { id: project.category.toLowerCase(), name: project.category, slug: project.category.toLowerCase() },
+        tag: project.tag,
+        description: project.description,
+        artifacts: project.artifacts.map((a) => ({ name: a, url: '' })),
+        year: project.year,
+        role: project.role,
+        coverUrl: null,
+        repositoryUrl: null,
+        order: index,
+        published: true,
+      })),
+    ),
+  }
+})
 
 function renderAt(path: string) {
   return render(
@@ -53,7 +85,7 @@ describe('navegação', () => {
 })
 
 describe('projetos', () => {
-  it('mostra imagem, descrição e artefatos em cada projeto', () => {
+  it('mostra imagem, descrição e artefatos em cada projeto', async () => {
     renderAt('/projetos')
 
     const expected = [
@@ -63,7 +95,7 @@ describe('projetos', () => {
     ]
 
     for (const item of expected) {
-      const title = screen.getByRole('heading', { level: 2, name: item.name })
+      const title = await screen.findByRole('heading', { level: 2, name: item.name })
       const card = title.closest('.card')
 
       expect(card).not.toBeNull()
@@ -80,15 +112,16 @@ describe('projetos', () => {
     const user = userEvent.setup()
     renderAt('/projetos')
 
+    await screen.findByRole('heading', { level: 2, name: '[Nome do projeto 1]' })
     expect(within(projectList()).getAllByRole('heading', { level: 2 })).toHaveLength(3)
 
     await user.click(screen.getByRole('button', { name: 'Mobile' }))
-    expect(within(projectList()).getAllByRole('heading', { level: 2 })).toHaveLength(1)
+    expect(await within(projectList()).findAllByRole('heading', { level: 2 })).toHaveLength(1)
     expect(screen.getByRole('heading', { level: 2, name: '[Nome do projeto 2]' })).toBeInTheDocument()
     expect(screen.queryByRole('heading', { level: 2, name: '[Nome do projeto 1]' })).not.toBeInTheDocument()
 
     await user.click(screen.getByRole('button', { name: 'Todos' }))
-    expect(within(projectList()).getAllByRole('heading', { level: 2 })).toHaveLength(3)
+    expect(await within(projectList()).findAllByRole('heading', { level: 2 })).toHaveLength(3)
   })
 })
 
